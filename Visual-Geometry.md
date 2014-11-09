@@ -1,0 +1,1 @@
+Geometric types that wish to be visualized must implement the the `Visual::IObservableGeometry` interface. The [[geometry library]] also provides the `Visual::Geometry` abstract type that is usually inherited to provide a default implementation of both interfaces.
