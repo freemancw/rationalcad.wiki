@@ -1,4 +1,4 @@
-The renderer handles the details of how to render the scene.
+The renderer handles the details of how to render the [[scene]].
 
 * InitContext
 * UpdateRenderGroup
