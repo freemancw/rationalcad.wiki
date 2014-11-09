@@ -1,0 +1,1 @@
+There are many order-independent transparency techniques.
