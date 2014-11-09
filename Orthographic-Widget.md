@@ -1,1 +1,1 @@
-The orthographic widget provides an [[integer grid|integer-grid]] and an orthographic projection of the scene.
+The orthographic widget provides an [[integer grid]] and an orthographic projection of the scene.
