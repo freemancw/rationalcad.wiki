@@ -1,0 +1,1 @@
+The scene is composed of scene objects.
