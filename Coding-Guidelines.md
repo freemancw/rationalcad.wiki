@@ -1,1 +1,1 @@
-We use Google's C++ style guide.
+Use [Google's C++ style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html).
