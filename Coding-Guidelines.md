@@ -1,0 +1,1 @@
+We use Google's C++ style guide.
