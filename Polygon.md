@@ -1,0 +1,1 @@
+The [[geometry library]] provides a 2D polygon type. It is composed of a [[polyline]] boundary.
