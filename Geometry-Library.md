@@ -1,4 +1,4 @@
-The geometry library contains implementations of geometric objects, predicates, and constructions.
+The geometry library contains implementations of geometric objects, [[predicates]], and [[constructions]].
 
 * [[Polyline]]
 * [[Polygon]]
