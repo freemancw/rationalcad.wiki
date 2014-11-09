@@ -1,0 +1,1 @@
+A polytope is a bounded (finite) polyhedron. In RationalCAD, we are concerned with convex polytopes in three dimensions so the word polytope should be assumed to mean "3D convex polytope".
