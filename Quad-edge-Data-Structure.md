@@ -1,1 +1,1 @@
-The [[geometry library]] provides an implementation of Guibas and Stolfi's quad-edge data structure.
+The [[geometry library]] provides an implementation of Guibas and Stolfi's quad-edge data structure. derp
