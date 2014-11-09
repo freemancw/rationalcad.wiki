@@ -1,0 +1,1 @@
+The perspective widget provides a 3D perspective view of the scene.
