@@ -1,0 +1,1 @@
+The orthographic widget provides a grid and an orthographic projection of the scene.
