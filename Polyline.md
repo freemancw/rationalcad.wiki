@@ -1,1 +1,1 @@
-The geometry library provides a 2D polyline type. It uses a deque as a backing-store for vertices, and supports standard deque operations.
+The [[geometry library]] provides a 2D polyline type. It uses a deque as a backing-store for vertices, and supports standard deque operations.
