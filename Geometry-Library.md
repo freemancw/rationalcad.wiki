@@ -3,6 +3,7 @@ The geometry library contains implementations of geometric objects, [[predicates
 * [[Polyline]]
 * [[Polygon]]
 * [[Polytope]]
+* [[Quad-Edge Data Structure]]
 * [[Line]]
 * [[Segment]]
 * [[Point]]
