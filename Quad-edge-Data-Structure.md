@@ -1,1 +1,1 @@
-The [[geometry library]] provides an implementation of Guibas and Stolfi's quad-edge data structure. 
+The [[geometry library]] provides an implementation of Guibas and Stolfi's quad-edge data structure. The quad-edge data structure represents [[subdivisions | subdivision]] of the plane; thus it may represent two dimensional structures (e.g. [[triangulations | triangulation]]) or three dimensional embeddings (e.g. [[polytopes | polytope]]).
