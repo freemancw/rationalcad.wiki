@@ -1,5 +1,5 @@
 Rendering transparent surfaces is not as trivial as one might imagine. Specifically, one runs into the problem
-of order independent transparency (OIT), which is the problem of compositing layers of translucent pixels
+of _order-independent transparency_ (OIT), which is the problem of compositing layers of translucent pixels
 on top of one another such that the order in which surfaces are rendered does not affect the final pixel color.
 This problem arises because the terms in the blending equation are not commutative, so different orders of
 compositing result in incorrect pixel colors. There are a number of solutions to this problem. Specifically,
