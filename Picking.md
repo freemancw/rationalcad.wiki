@@ -1,1 +1,1 @@
-(![Picking drawing](http://freemancw.com/junk/picking.jpg))
+![Picking drawing](http://freemancw.com/junk/picking.jpg)
