@@ -12,4 +12,4 @@ OIT techniques may be categorized into exact and approximate methods. The ground
 
 ##### Our Solution
 
-The workbench does not currently have a full implementation of OIT available (see [this](../issues/4) issue.) However, the main framework is in place. Most OIT techniques require a separation between opaque and transparent geometry. The visual interface supports transparent materials, and when we generate vertex buffers to send to OpenGL for rendering, opaque and transparent vertices are segregated into different buffers. This means that it is easy to render opaque objects before transparent ones.
+RationalCAD does not currently have a full implementation of OIT available (see [this](../issues/4) issue.) However, the main framework is in place. Most OIT techniques require a separation between opaque and transparent geometry. The visual interface supports transparent materials, and when we generate vertex buffers to send to OpenGL for rendering, opaque and transparent vertices are segregated into different buffers. This means that it is easy to render opaque objects before transparent ones.
