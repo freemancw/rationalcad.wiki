@@ -1,1 +1,2 @@
-Welcome to the rationalcad wiki!
+The RationalCAD wiki provides documentation for developers and users of the workbench and geometric library. This includes a number of tutorials on how to perform various tasks, such as [[adding new geometric types]] and [[adding new algorithms]]. If you're interested in contributing, then be sure to check out how to [[compile from source code|compiling]], read up on our [[coding guidelines]], and understand the [[folder structure]].
+
