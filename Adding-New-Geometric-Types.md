@@ -1,4 +1,4 @@
-This page covers how to add new geometric types to the DDAD workbench.
+This page covers how to add new geometric types to RationalCAD.
 
 1. Create a new header and implementation file under the geometry library folder. See [[folder structure]]. File names are in lower case with underscores between words (e.g. `geometry/my_geometric_type.h`.) Smaller, closely related items should be placed in the same file to avoid proliferation of tiny fragment files (e.g. polyline and polygon types are both placed into files named `polygon.h/polygon.cpp`.) See the [[coding guidelines]] for more detail on naming conventions.
 1. Define the interface of your new geometric type. You may use the template provided below or look to existing geometric types for guidance. Importantly, you must inherit from `Visual::Geometry`. Some things you should notice about the template:
