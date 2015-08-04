@@ -3,6 +3,4 @@
   * [Visual Studio Community 2013](http://www.visualstudio.com/en-us/products/free-developer-offers-vs)
   * [CMake 2.8.12 or later](http://www.cmake.org/download/)
   * [Qt 5.5 64-bit](http://www.qt.io/download-open-source/)
-1. Open RationalCAD in QtCreator.
-
-![Open in QtCreator](http://freemancw.com/junk/rationalcad-open-cmakelists.png)
+1. Open RationalCAD in QtCreator. ![Open in QtCreator](http://freemancw.com/junk/rationalcad-open-cmakelists.png)
