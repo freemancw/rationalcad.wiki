@@ -1,3 +1,5 @@
+### Compiling on Windows
+
 1. Clone the repository. `git clone https://github.com/freemancw/rationalcad.git `
 1. Install prerequisite software.
   * [Visual Studio Community 2013](http://www.visualstudio.com/en-us/products/free-developer-offers-vs)
