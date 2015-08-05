@@ -1,4 +1,4 @@
-The DDAD library and workbench share two dependencies: [MPIR](http://mpir.org/) and [EasyLogging++](https://github.com/easylogging/easyloggingpp). MPIR is a wrapper around GMP and provides arbitrary precision integer, rational, and floating-point types. EasyLogging++ is a header-only logging library for C++. 
+The RationalCAD [[geometry library]] and GUI share two dependencies: [MPIR](http://mpir.org/) and [EasyLogging++](https://github.com/easylogging/easyloggingpp). MPIR is a wrapper around GMP and provides arbitrary precision integer, rational, and floating-point types. EasyLogging++ is a header-only logging library for C++. 
 
 ##### The Problem
 
