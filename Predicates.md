@@ -1,0 +1,1 @@
+Geometric predicates are often the sign of a determinant.
