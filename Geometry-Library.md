@@ -1,3 +1,5 @@
+![Geometric library](http://freemancw.com/junk/rationalcad-geometric-library.png)
+
 The geometry library contains implementations of geometric objects, [[predicates]], and [[constructions]]. It also defines a visual interface that the RationalCAD GUI uses to visualize objects and animate algorithms for debugging.
 
 * [[Polyline]]
