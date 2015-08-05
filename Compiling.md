@@ -1,3 +1,5 @@
+RationalCAD is composed of a geometry library and the actual GUI program. While the geometry library has minimal dependencies, the GUI is built using the Qt framework. Thus, most developers will prefer to work within Qt Creator. This guide to compiling is built with these users in mind. RationalCAD uses CMake to structure the compilation process. 
+
 ##### Windows x64
 
 1. Clone the repository. `git clone https://github.com/freemancw/rationalcad.git `
