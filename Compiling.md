@@ -1,4 +1,4 @@
-##### Windows
+##### Windows x64
 
 1. Clone the repository. `git clone https://github.com/freemancw/rationalcad.git `
 1. Install prerequisite software.
