@@ -8,3 +8,4 @@
 1. Open `rationalcad/CMakeLists.txt` in QtCreator. ![Open in QtCreator](http://freemancw.com/junk/rationalcad-qtcreator-cmakelists.png)
 1. Choose the build location. Typically this should be an out-of-source folder (e.g. if the RationalCAD source is in `C:\workspace\rationalcad` then the build folder is `C:\workspace\rationalcad-build`). ![Choose build location](http://freemancw.com/junk/rationalcad-qtcreator-build-location.png)
 1. Run CMake with default settings. ![Run CMake](http://freemancw.com/junk/rationalcad-qtcreator-run-cmake.png)
+1. Choose `Build -> Build All`. ![Build all](http://freemancw.com/junk/rationalcad-qtcreator-build-all.png)
