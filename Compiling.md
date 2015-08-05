@@ -6,4 +6,4 @@
   * [CMake 2.8.12 or later](http://www.cmake.org/download/) (Choose to add `cmake` to your path for all users.)
   * [Qt 5.5 64-bit](http://www.qt.io/download-open-source/)
 1. Open `rationalcad/CMakeLists.txt` in QtCreator. ![Open in QtCreator](http://freemancw.com/junk/rationalcad-qtcreator-cmakelists.png)
-1. Choose `Build -> Run CMake`.
+1. Choose the build location. Typically this should be an out-of-source folder (e.g. if the RationalCAD source is in `C:\workspace\rationalcad` then the build folder is `C:\workspace\rationalcad-build`). ![Choose build location](http://freemancw.com/junk/rationalcad-qtcreator-buildlocation.png)
