@@ -104,7 +104,7 @@ This page covers how to add new geometric types to RationalCAD.
 
   ![New file for creation method widget](http://cs.unc.edu/~freeman/DDAD/media/gui-creation-method-new-file.png)
 
-Choose "Qt Designer Form Class." On the next screen, choose the `widget` type and click next. Name your files and class according to the following pattern:
+  Choose "Qt Designer Form Class." On the next screen, choose the `widget` type and click next. Name your files and class according to the following pattern:
 
   ![Creation method naming convention](http://freemancw.com/rationalcad/images/creation-method-naming.png)
 
