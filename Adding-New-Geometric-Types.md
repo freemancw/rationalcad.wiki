@@ -143,7 +143,7 @@ This page covers how to add new geometric types to RationalCAD.
   }
   ```
 
-1. Add entries for your type in the InputState enum:
+1. Add entries for your type in the `InputState` enum in `config.h`:
 
   ```C++
   enum class InputState {
@@ -159,4 +159,45 @@ This page covers how to add new geometric types to RationalCAD.
       CREATE_POLYTOPE,
       UPDATE_POLYTOPE
   };
+  ```
+
+1. Add appropriate signals to the `OrthographicWidget` class in `qt_widget_orthographic.h`.
+  ```C++
+  signals:
+      void ChangeMessage(const QString& msg);
+      void SelectObject(const QVector2D& coords);
+
+      // pointset
+      void BeginCreatePointSet(const QVector2D& start);
+      void UpdateNewPointSet(const QVector2D& cur);
+      void EndCreatePointSet();
+
+      // polyline
+      void BeginCreatePolyline(const QVector2D& start);
+      void UpdateNewPolyline(const QVector2D& cur);
+      void EndCreatePolyline();
+      void ExecuteMelkman();
+
+      // ...
+    ```
+
+1. Add corresponding slots to the `SceneObserver` class in `scene.h`.
+
+  ```C++
+  public slots:
+      // point set
+      void onBeginCreatePointSet(const QVector2D& cur);
+      void onCreatePointSet(const QVector<QVector3D>& data);
+      void onUpdateNewPointSet(const QVector2D& cur);
+      void onEndCreatePointSet();
+      void onComputeTerrainMeshForSelectedPointSet();
+
+      // polyline
+      void onBeginCreatePolyline(const QVector2D& cur);
+      void onUpdateNewPolyline(const QVector2D& cur);
+      void onEndCreatePolyline();
+      void onExecuteMelkman();
+      void onComputeMelkmanForSelectedPolyline();  
+
+      // ...
   ```
