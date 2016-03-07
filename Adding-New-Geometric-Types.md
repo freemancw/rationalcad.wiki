@@ -201,3 +201,21 @@ This page covers how to add new geometric types to RationalCAD.
 
       // ...
   ```
+
+1. Connect the signals in `OrthographicWidget` to the slots in `SceneObserver`. Do this inside of `OrthographicWidget::initialize`.
+
+  ```C++
+  // pointset
+  connect(this,
+          SIGNAL(BeginCreatePointSet(QVector2D)),
+          &scene_manager_->scene_observer_,
+          SLOT(onBeginCreatePointSet(QVector2D)));
+  connect(this,
+          SIGNAL(UpdateNewPointSet(QVector2D)),
+          &scene_manager_->scene_observer_,
+          SLOT(onUpdateNewPointSet(QVector2D)));
+  connect(this,
+          SIGNAL(EndCreatePointSet()),
+          &scene_manager_->scene_observer_,
+          SLOT(onEndCreatePointSet()));
+  ```
