@@ -106,7 +106,7 @@ This page covers how to add new geometric types to RationalCAD.
 
   Choose "Qt Designer Form Class." On the next screen, choose the `widget` type and click next. Name your files and class according to the following pattern:
 
-  ![Creation method naming convention](http://freemancw.com/rationalcad/images/creation-method-naming.png)
+  ![Creation method naming convention](http://freemancw.com/rationalcad/images/creation-method-pattern.png)
 
 1. In order to get your new files to show up in QtCreator, you need to add them to the RationalCAD project's `CMakeLists.txt`. After you add your file names, perform `Build -> Run CMake`.
 
