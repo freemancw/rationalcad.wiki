@@ -108,7 +108,7 @@ This page covers how to add new geometric types to RationalCAD.
 
   ![Creation method naming convention](http://freemancw.com/rationalcad/images/creation-method-naming.png)
 
-1. In order to get your new files to show up in QtCreator, you need to add them to the RationalCAD project's `CMakeLists.txt`. 
+1. In order to get your new files to show up in QtCreator, you need to add them to the RationalCAD project's `CMakeLists.txt`. After you add your file names, perform `Build -> Run CMake`.
 
   ![Creation method CMake](http://freemancw.com/rationalcad/images/creation-method-cmake.png)
 
