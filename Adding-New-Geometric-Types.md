@@ -142,3 +142,21 @@ This page covers how to add new geometric types to RationalCAD.
       }
   }
   ```
+
+1. Add entries for your type in the InputState enum:
+
+  ```
+enum class InputState {
+    SELECT,
+    TRANSLATE,
+    ROTATE,
+    CREATE_POINTSET,
+    UPDATE_POINTSET,
+    CREATE_POLYLINE,
+    UPDATE_POLYLINE,
+    CREATE_POLYGON,
+    UPDATE_POLYGON,
+    CREATE_POLYTOPE,
+    UPDATE_POLYTOPE
+};
+  ```
