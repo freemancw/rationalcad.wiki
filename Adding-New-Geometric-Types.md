@@ -104,6 +104,10 @@ This page covers how to add new geometric types to RationalCAD.
 
   ![New file for creation method widget](http://cs.unc.edu/~freeman/DDAD/media/gui-creation-method-new-file.png)
 
+Choose "Qt Designer Form Class." On the next screen, choose the `widget` type and click next. Name your files and class according to the following pattern:
+
+  ![Creation method naming convention](http://freemancw.com/rationalcad/images/creation-method-naming.png)
+
 1. Implement the `toggle` event handler for the button. Right-click on the button in Qt Designer and choose `Go to slot...` then `toggled(bool)`. This will automatically add the appropriate member functions onto the main window class and navigate you to the implementation stub in `qt_window_main.cpp`. Below is the toggled handler for Polyline_2r objects. Some things to notice:
 
   * All creation buttons must call `uncheckInputModeButtons()` since creation and input mode buttons are mutually exclusive. 
